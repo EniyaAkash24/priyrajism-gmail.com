@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rajalakshmi Portfolio</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+  html, body {
+    margin: 0; padding: 0;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    background: #1b0f2c;
+    color: #fff;
+    scroll-behavior: smooth;
+  }
+
+  /* Particle Background */
+  .particle-bg {
+    position: fixed; width: 100%; height: 100%; top: 0; left: 0;
+    pointer-events: none; z-index: 0;
+    background-image: radial-gradient(3px 3px at 10px 20px, #f43f5e, transparent),
+                      radial-gradient(2px 2px at 70px 50px, #f472b6, transparent),
+                      radial-gradient(1px 1px at 150px 90px, #fb7185, transparent);
+    background-size: 200px 200px;
+    animation: moveParticles 20s linear infinite;
+  }
+
+  @keyframes moveParticles {
+    0% {background-position: 0 0, 0 0, 0 0;}
+    100% {background-position: 600px 600px, 400px 400px, 300px 500px;}
+  }
+
+  /* Slide Styles */
+  .slide {
+    min-height: 100vh; display: flex; align-items: center; justify-content: center; flex-direction: column;
+    padding: 20px; position: relative; z-index: 1; opacity: 0; transform: translateY(50px);
+    transition: all 1s ease-in-out;
+  }
+  .slide.active { opacity: 1; transform: translateY(0); }
+
+  /* Welcome Slide */
+  .welcome-new {
+    background: linear-gradient(135deg, #f43f5e, #f472b6, #fb7185);
+    color: #fff; text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center;
+    min-height: 100vh;
+  }
+  .welcome-new h1 { font-size: 90px; margin: 0; text-shadow: 3px 3px 15px rgba(0,0,0,0.5); animation: fadeIn 2s ease-in-out; }
+  .welcome-new .name { font-size: 48px; margin: 20px 0; font-weight: 600; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+  .welcome-new .quote { font-size: 32px; font-style: italic; max-width: 900px; color: #ffe4e6; animation: fadeIn 2s ease-in-out 0.5s; }
+
+  @keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+
+  /* Card Styles */
+  .card {
+    width: 90%; max-width: 900px; padding: 50px; border-radius: 25px;
+    background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(16px);
+    box-shadow: 0 0 50px rgba(244,63,94,0.4); margin-bottom: 50px;
+    display: flex; flex-direction: column; align-items: flex-start;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+  }
+  .card:hover { transform: translateY(-15px) scale(1.02); box-shadow: 0 0 80px rgba(244,63,94,0.7); }
+  .card h2 { font-size: 36px; margin-bottom: 20px; background: linear-gradient(90deg,#f472b6,#f43f5e); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .card p { font-size: 20px; color: #ffe4e6; line-height: 1.8; margin-bottom: 10px; }
+  .card ul { padding-left: 20px; color: #ffe4e6; line-height: 1.7; }
+
+  /* Contact Slide */
+  .contact-slide h2 { font-size: 40px; margin-bottom: 20px; color: #f472b6; }
+  .contact-slide p { font-size: 22px; color: #ffe4e6; }
+  .contact-slide a { color: #f43f5e; text-decoration: none; font-weight: 600; transition: all 0.3s ease; }
+  .contact-slide a:hover { text-decoration: underline; }
+
+  body::-webkit-scrollbar { width: 8px; }
+  body::-webkit-scrollbar-thumb { background: #f472b6; border-radius: 4px; }
+</style>
+</head>
+<body>
+<div class="particle-bg"></div>
+
+<!-- Welcome Slide -->
+<section class="slide welcome-new">
+  <h1>WELCOME</h1>
+  <p class="name">Rajalakshmi</p>
+  <p class="quote">"Precision, Accuracy & Passion in Payroll"</p>
+</section>
+
+<!-- Slide 2 -->
+<section class="slide">
+  <div class="card">
+    <h2>Payroll Specialist – Accuracy & Compliance Expert</h2>
+    <p><strong>Delivering 100% payroll accuracy, automation, statutory compliance, and data-driven reporting with strong audit and financial control expertise.</strong></p>
+    <ul>
+      <li>5+ years experience handling payroll for diverse organizations.</li>
+      <li>End-to-end payroll operations with zero errors.</li>
+      <li>Expert in payroll systems, Excel automation, and HRMS tools.</li>
+      <li>Audit-ready payroll processes with statutory compliance.</li>
+      <li>Focused on continuous improvement through analytics.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Slide 3 -->
+<section class="slide">
+  <div class="card">
+    <h2>Full Payroll Lifecycle Management</h2>
+    <p><strong>Handled salary structuring, FnF, reconciliation, payslip generation, and automation-driven payroll processing.</strong></p>
+    <ul>
+      <li>Structured employee salaries accurately.</li>
+      <li>Managed Full & Final settlements on time.</li>
+      <li>Monthly payroll reconciliation to avoid discrepancies.</li>
+      <li>Generated payslips and management reports.</li>
+      <li>Implemented automation for efficient processing.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Slide 4 -->
+<section class="slide">
+  <div class="card">
+    <h2>Zero-Penalty Compliance Expert</h2>
+    <p><strong>PF, ESI, PT, TDS, LWF, Bonus, Gratuity with audit-ready documentation.</strong></p>
+    <ul>
+      <li>Accurate PF & ESI filing.</li>
+      <li>Professional Tax & LWF management.</li>
+      <li>TDS computation and filing.</li>
+      <li>Bonus & Gratuity processing.</li>
+      <li>Documentation for audits.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Slide 5 -->
+<section class="slide">
+  <div class="card">
+    <h2>Automation for Error-Free Payroll</h2>
+    <p><strong>Excel + HRMS automation for efficient payroll processing.</strong></p>
+    <ul>
+      <li>Excel macros & formulas.</li>
+      <li>HRMS integration for employee data.</li>
+      <li>Reduced errors and processing time by 50%.</li>
+      <li>Self-service payslips for employees.</li>
+      <li>Automated validation checks.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Slide 6 -->
+<section class="slide">
+  <div class="card">
+    <h2>Payroll Reporting & Insights</h2>
+    <p><strong>Dashboards, variance analysis, and cost tracking MIS.</strong></p>
+    <ul>
+      <li>Custom dashboards for salary distribution.</li>
+      <li>Variance analysis for payroll trends.</li>
+      <li>Cost tracking reports for budgeting.</li>
+      <li>Actionable insights to reduce overhead.</li>
+      <li>MIS presented to senior management.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Slide 7 -->
+<section class="slide">
+  <div class="card">
+    <h2>TDS & Form 16 Expertise</h2>
+    <p><strong>Handled tax declaration, TDS computation, and Form 16 processing.</strong></p>
+    <ul>
+      <li>Assisted in tax declarations & proof submission.</li>
+      <li>Computed TDS accurately.</li>
+      <li>Cross-checked calculations.</li>
+      <li>Generated Form 16 annually.</li>
+      <li>Ensured full tax compliance.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Slide 8 -->
+<section class="slide">
+  <div class="card">
+    <h2>Audit-Ready Payroll Management</h2>
+    <p><strong>Prepared payroll documentation for audits ensuring compliance & secure records.</strong></p>
+    <ul>
+      <li>Secure and organized payroll records.</li>
+      <li>Audit-ready documentation.</li>
+      <li>Periodic internal audits.</li>
+      <li>Auditor coordination.</li>
+      <li>Implemented document retention policies.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Slide 9: Contact -->
+<section class="slide contact-slide">
+  <div class="card">
+    <h2>Contact & Connect</h2>
+    <p>Reach out for collaboration or inquiries:</p>
+    <p><a href="priyrajism@gmail.com">priyrajism@gmail.com</a></p>
+    <p>Professional connections welcome!</p>
+  </div>
+</section>
+
+<script>
+  // Scroll reveal animation
+  const slides = document.querySelectorAll('.slide');
+  const revealSlides = () => {
+    const scrollTop = window.scrollY + window.innerHeight / 1.2;
+    slides.forEach(slide => {
+      if (slide.offsetTop < scrollTop) slide.classList.add('active');
+    });
+  };
+  window.addEventListener('scroll', revealSlides);
+  window.addEventListener('load', revealSlides);
+</script>
+
+</body>
+</html>
